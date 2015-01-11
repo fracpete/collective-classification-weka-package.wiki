@@ -1,0 +1,2 @@
+* First, download a [release](https://github.com/fracpete/collective-classification-weka-package/releases)
+* Second, install the downloaded zip file using WEKA's package manager, clicking on the *Unofficial File/URL* button.
